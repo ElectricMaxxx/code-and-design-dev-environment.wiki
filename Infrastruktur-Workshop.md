@@ -33,6 +33,9 @@ Wir nehmen uns jetzt 30 Minuten Zeit mit eine Idee pro Team und setzen es einfac
 1. Aufwand in der Instellation
 2. Funktionsfähigkeit
 3. Dokumentation
+b
+
+Bitte gebt zu jedem Punkt auch noch eine kurze Erklärung. Was hätte euch gefehlt, was hat euch enttäuscht. Was hat super geklappt.
 
 Ziel solle es sein, dass ihr eine Datei `index.php` anlegt mit folgendem Inhalt:
 ```php
